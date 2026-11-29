@@ -18,8 +18,7 @@ Il progetto nasce da un'esigenza personale e rappresenta anche un'occasione di s
 
 ## Versioni
 
-- **Versione 0:** prima versione del programma.
-- **Versione 1.0:** riorganizzazione del codice, introduzione della gestione degli archivi e ampliamento delle funzionalità.
+**Versione 1.0:**
 
 ## Requisiti
 
