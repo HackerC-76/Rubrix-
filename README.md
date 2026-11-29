@@ -22,7 +22,7 @@ Il progetto nasce da un'esigenza personale e rappresenta anche un'occasione di s
 
 ## Requisiti
 
-- Sistema operativo Linux o Unix-like
+- Sistema operativo GNU/Linux o Unix-like
 - Compilatore GCC
 
 ## Compilazione
