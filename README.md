@@ -30,12 +30,14 @@ Il progetto nasce da un'esigenza personale e rappresenta anche un'occasione di s
 
 Per la compilazione di Rubrix occorre avere installato sulla propria distribuzione GNU/Linux il GNU GCC Compiler.
 Aprire in ambiente Linux un terminale con la combinazione di tasti CTR-ALT-C e digitare nella directory in cui il sorgente è salvato:
-[gcc -Wall -Wextra -g rubrix.c -o rubrix]
+
+$ gcc -Wall -Wextra -g rubrix.c -o rubrix
 
 ## Esecuzione
 
 Terminata la compilazione, digitare la seguente riga di comando:
-[./rubrix]
+
+$ ./rubrix
 
 ## Licenza
 
