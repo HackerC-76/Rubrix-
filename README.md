@@ -18,7 +18,7 @@ Il progetto nasce da un'esigenza personale e rappresenta anche un'occasione di s
 
 ## Versioni
 
-**Versione 1.0:**
+**Versione 1.0**
 
 ## Requisiti
 
